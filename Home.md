@@ -43,12 +43,13 @@
 ## 06 프로젝트 진행
 프로젝트 기획 및 개발에 대한 과정은 우측 사이드바에서 확인 가능합니다.
 ### 🔎 Search Title
-  - OIDCground rule
-  - design
-  - 요구사항 분석서
-  - API설계
-  - ERD설계
-  - 서비스 아키텍처 등 
+  - [OIDC]
+  - [Ground Rule]
+  - [Design]
+  - [요구사항 분석서]
+  - [API 설계]
+  - [ERD 설계]
+  - [서비스 아키텍처] 등 
 
 ## 07 etc. 
 - ODIC 예선 ppt 자료 [ 추후 업로드 예정 ]
