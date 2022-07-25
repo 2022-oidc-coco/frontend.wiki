@@ -38,7 +38,7 @@
 |------|---|---|
 |고은서|[Koeunseooooo](https://github.com/Koeunseooooo)</center>|rhdmstj1740@gmail.com|
 |류정화|[ryulullalaa](https://github.com/ryulullalaa)|yoorizu@naver.com|
-|송경민|[skm0626](https://github.com/skm0626)|작성 예정|
+|송경민|[skm0626](https://github.com/skm0626)|skm0626@naver.com|
 
 ## 06 프로젝트 진행
 프로젝트 기획 및 개발에 대한 과정은 우측 사이드바에서 확인 가능합니다.
