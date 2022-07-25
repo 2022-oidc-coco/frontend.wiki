@@ -37,7 +37,7 @@
 |이름|Github|Contact|
 |------|---|---|
 |고은서|[Koeunseooooo](https://github.com/Koeunseooooo)</center>|rhdmstj1740@gmail.com|
-|류정화|[ryulullalaa](https://github.com/ryulullalaa)|작성 예정|
+|류정화|[ryulullalaa](https://github.com/ryulullalaa)|yoorizu@naver.com|
 |송경민|[skm0626](https://github.com/skm0626)|작성 예정|
 
 ## 06 프로젝트 진행
