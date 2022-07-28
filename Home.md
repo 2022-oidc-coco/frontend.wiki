@@ -45,11 +45,13 @@ Youplace
 ### 🔎 Search Title
   - [OIDC]
   - [Ground Rule]
-  - [Design]
-  - [요구사항 분석서 및 서비스 흐름도]
+  - [UI/UX Design]
+  - [요구사항 분석서 및 Usecase Diagram]
   - [API 설계]
   - [ERD 설계]
-  - [서비스 아키텍처] 등 
+  - [서비스 아키텍처]
+  - [사용자 메뉴얼]
+ 등 
 
 ## 06 etc. 
 - ODIC 예선 ppt 자료 ( https://github.com/2022-oidc-coco/frontend/blob/main/COCO_%EC%98%88%EC%84%A0%20%EC%B5%9C%EC%A2%85.pptx )
