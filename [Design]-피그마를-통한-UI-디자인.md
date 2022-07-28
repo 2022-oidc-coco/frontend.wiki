@@ -15,6 +15,3 @@
 https://www.figma.com/file/7FYcH1FdjLoMilvpuX0W2x/oidc_2022_figma?node-id=0%3A1
 
 
-### 페이지 별 간략 소개
-(추후 업로드 예정입니다)
-
