@@ -45,8 +45,8 @@ Youplace
   - [OIDC]
   - [Ground Rule]
   - [UI/UX Design]
-  - [요구사항 분석서]
-  - [UML]유즈케이스 다이어그램
+  - [요구사항 명세서]
+  - [UML]유스케이스 다이어그램
   - [API 설계]
   - [ERD 설계]
   - [시스템 구상도]
