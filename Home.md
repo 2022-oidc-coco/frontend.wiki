@@ -45,10 +45,11 @@ Youplace
   - [OIDC]
   - [Ground Rule]
   - [UI/UX Design]
-  - [요구사항 분석서 및 Usecase Diagram]
+  - [요구사항 분석서]
+  - [Usecase Diagram]
   - [API 설계]
   - [ERD 설계]
-  - [서비스 아키텍처]
+  - [시스템 구상도]
   - [사용자 메뉴얼]
  등 
 
